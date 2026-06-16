@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação</title>
+    <script src="adivinhação.js"></script>
+</head>
+<body>
+
+    <h1>Jogo de Adivinhação</h1>
+
+
+
+    <p>O jogo escolher um número de 0 a 100 e é seu trabalho descobrir qual é esse número misterioso!</p>
+    <p>Escolha um numero de 0 a 100 para começar.</p>
+    <p>Você tem apenas 10 tentativas!</p>
+
+    <label for="palpite">Qual será o seu palpite?</label>
+    <input type="palpite" name="palpite" id="palpite">
+    <div id="mensagem"></div>
+    <button id="btn-chutar" onclick="verificarPalpite()">Chutar!</button>
+    <button id="btn-reiniciar" onclick="resetarJogo()" style="display:none;">Jogar novamente</button>
+
+    <h2>Será que você acertou?</h2>
+
+    <div id="mensagemResultado"></div>
+    <div id="mensagemDica"></div>
+
+
+</body>
+</html>
